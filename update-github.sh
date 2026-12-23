@@ -21,6 +21,9 @@ git push bitbucket master
 # push to gitlab
 git push gitlab master
 
+# push to codeberg
+git push codeberg master
+
 # synchronize the fileio repository
 cd $FILEIODIR || exit
 rsync -arp --delete --exclude '.git' $FIELDTRIPDIR/fileio/* .
