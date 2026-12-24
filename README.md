@@ -21,7 +21,6 @@ The [fieldtrip/fieldtrip](https://github.com/fieldtrip/fieldtrip) repository use
 The [fieldtrip/website](https://github.com/fieldtrip/website) repository uses a webhook processed by the [DCCN webhook](https://github.com/Donders-Institute/hpc-webhook) service. It does the following
 
 - rebuild the website
-  - update the tags and push the update back to GitHub
   - rebuild the static version of the website
   - add some assets that are not part of the repository
 
@@ -36,7 +35,6 @@ Furthermore there are a number of daily jobs running in a cronjob on the DCCN co
 - make the latest release available on the download server
 - make the latest release available at the DCCN under home/common
 - update the documentation
-- update the citations
 - update the repository copies on gitlab and bitbucket
 - update the [fieldtrip/fileio]((https://github.com/fieldtrip/fileio) and the [fieldtrip/qsub]((https://github.com/fieldtrip/qsub) repositories
 
